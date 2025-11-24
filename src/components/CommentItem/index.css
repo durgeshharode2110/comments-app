@@ -1,0 +1,115 @@
+.amber {
+  background-color: #f59e0b;
+}
+
+.blue {
+  background-color: #0b69ff;
+}
+
+.orange {
+  background-color: #f97316;
+}
+
+.emerald {
+  background-color: #10b981;
+}
+
+.teal {
+  background-color: #14b8a6;
+}
+
+.red {
+  background-color: #b91c1c;
+}
+
+.light-blue {
+  background-color: #0ea5e9;
+}
+
+/* Write your CSS here */
+
+.comment-item{
+  margin-top: 0px;
+}
+.show-user-initial{
+   background-color:  #f97316;
+   border:none;
+   border-radius: 50px;
+   height: 40px;
+   width:40px;
+   color:#dee0e3;
+    font-size: 20px;
+    font-weight:100;
+     display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    margin-right: 10px;
+
+}
+.show-username-comment-section {
+ display: flex;
+ flex-direction: row;
+ align-items: center;
+}
+.username{
+   color: #1e293b;
+   font-size: 20px;
+   font-family: 'roboto';
+   font-weight: bold;
+}
+.user-comment{
+  color:#475569;
+  font-size: 15px;
+   font-family: 'roboto';
+   font-weight: 500;
+}
+.username-usercomment{
+  padding-top: 20px;
+}
+.like-delete-btn-section{
+  display:flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+.like-container{
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+.apply-like{
+   color: #0b69ff;
+   font-size: 15px;
+   font-family: 'roboto';
+   background-color: #00000000;
+   border:none;
+   cursor: pointer;
+   outline: none;
+}
+.like{
+  color: #1e293b;
+   font-size: 15px;
+   font-family: 'roboto';
+   background-color: #00000000;
+   border:none;
+   cursor: pointer;
+   outline: none;
+}
+.delete-btn{
+  cursor: pointer;
+  outline: none;
+  border:none;
+   background-color: #00000000;
+}
+.logo{
+  height:30px;
+  width:30px;
+  margin-right:10px;
+}
+.time{
+   color:#475569;
+   font-size: 10px;
+   font-family: 'roboto';
+   font-weight: 500;
+   margin-left: 10px;
+}
